@@ -11,8 +11,8 @@ PW:　 ADaWlK$EhcM%tkVVIPGN26g%
 
 4. Serve/ Domain	
 https://secure.sakura.ad.jp/rs/cp/
-ドメイン　　： foodoor.sakura.ne.jp
-パスワード　： rkTSwY+aca5J
+> Domain　　： foodoor.sakura.ne.jp
+> Pass　： rkTSwY+aca5J
 
 5. Welcart ※ không thể login cùng lúc nên trước khi truy cập phải thông báo với mn			
 https://secure.epsilon.jp/login.cgi?skm68660180
