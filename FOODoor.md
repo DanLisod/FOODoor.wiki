@@ -16,6 +16,17 @@ https://secure.sakura.ad.jp/rs/cp/
 
 5. Welcart ※ không thể login cùng lúc nên trước khi truy cập phải thông báo với mn			
 https://secure.epsilon.jp/login.cgi?skm68660180
+
+6. Q&A 
+https://docs.google.com/spreadsheets/d/1aCvVrX8gWRijPVMzROyXzxHE-iNuZBl-OkvBYQXStvA/edit#gid=1317633539
+
+7. Task list 
+https://docs.google.com/spreadsheets/d/1_KZRFOSj94sKOo8Ua7Sd0QMmuG8OmMjt7C9YmKnNJrM/edit#gid=0
+
+8. TEST & BUG report
+https://drive.google.com/drive/u/1/folders/1ViqchKEGV35etIOGE_vCQwpSYPYRgP-v
+
+9. 
 ID：68660180
 Pass：LWxsw8dV
 Application type：211000
