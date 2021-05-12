@@ -29,4 +29,6 @@ https://docs.google.com/spreadsheets/d/1_KZRFOSj94sKOo8Ua7Sd0QMmuG8OmMjt7C9YmKnN
 
 8. TEST & BUG report
 https://drive.google.com/drive/u/1/folders/1ViqchKEGV35etIOGE_vCQwpSYPYRgP-v
+
+9. Domain test: http://test-foodoor.lisod.vn/
  
