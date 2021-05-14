@@ -9,6 +9,8 @@ https://foodoor.jp/fd/wp-login.php
 ID:　fukaya
 PW:　 ADaWlK$EhcM%tkVVIPGN26g%
 
+TEST: http://54.255.49.227/fd/wp-admin/
+
 4. Serve/ Domain	
 https://secure.sakura.ad.jp/rs/cp/
 > Domain　　： foodoor.sakura.ne.jp
