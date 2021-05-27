@@ -4,12 +4,12 @@ https://www.figma.com/file/XCNXftoprYXZCYdQb36NVj/FOODoor?node-id=49%3A12
 
 2. Website: https://foodoor.jp/
 
-3. WP IPASS
-https://foodoor.jp/fd/wp-login.php	
+3. * Server test: http://54.255.49.227/fd/wp-admin/
+   * Server product (KHÔNG PHẬN SỰ MIỄN VÀO) : https://foodoor.jp/fd/wp-login.php	
 ID:　fukaya
 PW:　 ADaWlK$EhcM%tkVVIPGN26g%
+(Chung cho cả 2 server)
 
-TEST: http://54.255.49.227/fd/wp-admin/
 
 4. Serve/ Domain	
 https://secure.sakura.ad.jp/rs/cp/
